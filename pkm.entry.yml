@@ -1,0 +1,12 @@
+# 知识资产声明 —— csmusic 仓（S4 收尾：最小声明，README 即唯一资产）
+schema: pkm/entry/v0
+repo: csmusic
+role: Counter-Strike（CS:GO/CS2）音乐盒（Music Kit）MP3 成品库，含一个批量下载脚本。
+owner: SIWPAN
+assets:
+  - path: README.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
